@@ -89,6 +89,16 @@
     "en": "October 2026"
    },
    "rows": 7149
+  },
+  {
+   "id": "2026-11",
+   "date": "2026-11-30",
+   "file": "/ksei-repo/ksei-2026-11-30.xlsx",
+   "label": {
+    "id": "November 2026",
+    "en": "November 2026"
+   },
+   "rows": 6953
   }
  ]
 }
